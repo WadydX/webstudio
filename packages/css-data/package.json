@@ -20,8 +20,8 @@
     "@webstudio-is/tsconfig": "workspace:*",
     "html-tags": "^4.0.0",
     "mdn-data": "2.23.0",
-    "vitest": "^3.1.2",
-    "zod": "^3.24.2"
+    "vitest": "^4.1.11",
+    "zod": "^4.6.6"
   },
   "peerDependencies": {
     "zod": "^3.19.1"
@@ -35,7 +35,7 @@
   "dependencies": {
     "@webstudio-is/css-engine": "workspace:*",
     "change-case": "^5.4.4",
-    "colord": "^2.9.3",
+    "colord": "^2.9.4",
     "css-tree": "^2.3.1",
     "openai": "^3.2.1",
     "p-retry": "^6.2.1",
