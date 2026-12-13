@@ -18,14 +18,14 @@
     "fontkit": "^2.0.4",
     "image-meta": "^0.2.1",
     "immer": "^10.1.1",
-    "nanoid": "^5.1.5",
+    "nanoid": "^5.1.16",
     "warn-once": "^0.1.1"
   },
   "devDependencies": {
     "@types/fontkit": "^2.0.8",
     "@webstudio-is/tsconfig": "workspace:*",
-    "vitest": "^3.1.2",
-    "zod": "^3.24.2"
+    "vitest": "^4.1.11",
+    "zod": "^4.6.6"
   },
   "exports": {
     ".": {
